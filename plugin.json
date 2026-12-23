@@ -6,10 +6,10 @@
   "description": "Browse daily notes and separate calendars for ordinary notes created or last updated.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-calendar",
   "icon": "icon.svg",
   "category": "productivity",
   "compatibility": {
