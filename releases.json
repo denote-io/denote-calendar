@@ -5,7 +5,7 @@
     "kind": "source",
     "sourcePath": "plugins/calendar",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.6.0/denote.calendar-0.1.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.6.0/denote.calendar-0.1.0.tgz",
       "sha256": "7dab0be18966e9bd99bd6feff641eb8f2fe74f178f7ef7ba9c1ed399dc8d8c63",
       "sizeBytes": 66889
     }
@@ -16,7 +16,7 @@
     "kind": "source",
     "sourcePath": "plugins/calendar",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.6.0/denote.calendar-0.2.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.6.0/denote.calendar-0.2.0.tgz",
       "sha256": "bdd340c4b9c969eb75d956d67c67ee64c9c4f0b6bce5cc50eddd2ca0a80a38c0",
       "sizeBytes": 68477
     }
@@ -27,7 +27,7 @@
     "kind": "source",
     "sourcePath": "plugins/calendar",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.9.0/denote.calendar-0.2.2.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.9.0/denote.calendar-0.2.2.tgz",
       "sha256": "e8b5339afa63aaa07aad261d42d66d99d60282e4bc56dfb6766dd71411e98329",
       "sizeBytes": 68438
     }
@@ -38,7 +38,7 @@
     "kind": "source",
     "sourcePath": "plugins/calendar",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.8.3/denote.calendar-0.2.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.8.3/denote.calendar-0.2.1.tgz",
       "sha256": "9cf9cd864936af303c8b9296a5b2491cbb66994dc6ca7ac0db8749d36d302415",
       "sizeBytes": 68422
     }
@@ -49,7 +49,7 @@
     "kind": "source",
     "sourcePath": "plugins/calendar",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.calendar-0.2.3.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.calendar-0.2.3.tgz",
       "sha256": "56af8d2430e3dea1faee7bd96b4e3c1120fe1ed0c6cdb46ed61c9a57ea4a4db8",
       "sizeBytes": 68793
     }
