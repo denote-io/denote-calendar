@@ -169,6 +169,12 @@ function dateFromPath(path: string, settings: CalendarSettings): string | null {
   return isCalendarDate(date) ? date : null;
 }
 
+/** The `date` of a note's leading YAML frontmatter, read as strictly as the calendar reads it. */
+export function frontmatterDate(content: string): string | null {
+  const metadata = calendarMetadata(content.slice(0, 65_536), true);
+  return metadata.valid ? metadata.date : null;
+}
+
 interface CalendarMetadata {
   valid: boolean;
   daily: boolean;

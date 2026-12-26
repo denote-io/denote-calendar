@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "denote.calendar",
   "name": "Calendar and daily notes",
-  "version": "0.2.4",
-  "description": "Browse daily notes and separate calendars for ordinary notes created or last updated.",
+  "version": "0.3.0",
+  "description": "Browse daily notes, calendars of notes created or last updated, and events from an external iCalendar feed.",
   "publisher": {
     "name": "Denote",
     "url": "https://github.com/denote-io/denote"
@@ -17,7 +17,27 @@
     "minimumDenoteVersion": "0.6.0",
     "maximumDenoteVersion": "2.0.0"
   },
-  "permissions": [{ "capability": "calendar" }],
+  "permissions": [
+    { "capability": "calendar" },
+    { "capability": "commands" },
+    { "capability": "sidebar" },
+    { "capability": "note-events" },
+    {
+      "capability": "network",
+      "hosts": [
+        "calendar.google.com",
+        "*.icloud.com",
+        "outlook.office365.com",
+        "outlook.live.com",
+        "*.fastmail.com",
+        "*.proton.me",
+        "*.nextcloud.com",
+        "*.ts.net"
+      ]
+    },
+    { "capability": "workspace-write" },
+    { "capability": "clipboard-write" }
+  ],
   "entrypoint": "dist/index.js",
   "documentation": "guide.md",
   "legal": ["THIRD_PARTY_NOTICES.txt"],
@@ -41,6 +61,13 @@
         "title": "Include date metadata",
         "description": "Show other Markdown notes with a top-level date: YYYY-MM-DD in YAML frontmatter. Daily filenames take precedence.",
         "default": true
+      },
+      "feedUrl": {
+        "type": "string",
+        "title": "Calendar feed address",
+        "description": "Secret iCalendar (.ics) address of one external calendar, starting with https:// or webcal://. It is requested only when you run Calendar: refresh external events.",
+        "default": "",
+        "sensitive": true
       }
     }
   }

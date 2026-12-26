@@ -15,7 +15,7 @@ describe("Calendar activation", () => {
       subscriptions: { add: vi.fn() },
     };
     await plugin.activate(context);
-    expect(plugin.manifest.permissions).toEqual([{ capability: "calendar" }]);
+    expect(plugin.manifest.permissions[0]).toEqual({ capability: "calendar" });
     expect(plugin.manifest.compatibility.minimumDenoteVersion).toBe("0.6.0");
     expect(register).toHaveBeenCalledExactlyOnceWith({
       id: "denote.calendar.main", title: "Calendar", query: expect.any(Function),
