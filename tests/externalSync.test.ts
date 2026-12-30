@@ -71,7 +71,7 @@ async function failure(run: Promise<void>): Promise<string> {
 
 describe("external calendar activation", () => {
   it("declares the permissions and keeps the feed address sensitive", () => {
-    expect(plugin.manifest.version).toBe("0.3.0");
+    expect(plugin.manifest.version).toBe("0.3.1");
     expect(plugin.manifest.permissions).toEqual([
       { capability: "calendar" },
       { capability: "commands" },
